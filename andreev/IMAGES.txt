@@ -1,0 +1,10 @@
+Встроенный imagegen. Иллюстрации для черновика. Запросы для генерации
+
+dist/assets/living.jpg
+photorealistic-natural. Single landscape 3:2 interior photograph for an architectural studio website. Living room architectural editorial hero, confident rich burgundy sculptural velvet lounge chair at center left in foreground, pale travertine coffee table on right with ceramic vessel and thin branch, burgundy and warm cream cushions on a cream sofa partially visible on right, tall luminous linen curtains at left, beautiful bespoke dark walnut paneling and recessed bookshelves in background. Warm direct afternoon sun casting bold slanting shadows, prestigious but lived in. Frame shows the whole chair. Natural film texture, straight verticals, no text, no watermark, no borders, no people.
+
+dist/assets/kitchen.jpg
+photorealistic-natural. Single landscape 3:2 interior photograph for an architectural studio website. Architectural editorial kitchen, tall walnut cabinetry, cream veined stone backsplash and island, pendant globes, ceramic bowl, soft directional light, warm elegant apartment. Natural film texture, straight verticals, no text, no watermark, no borders, no people.
+
+dist/assets/bedroom.jpg
+photorealistic-natural. Single landscape 3:2 interior photograph for an architectural studio website. Architectural editorial bedroom, ivory linen bed, dark burgundy throw blanket, walnut wall behind bed, bedside lamp and tall linen curtain, sunlight. Elegant tactile apartment. Natural film texture, straight verticals, no text, no watermark, no borders, no people.
