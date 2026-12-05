@@ -17,6 +17,24 @@
   small.addEventListener('change', photos);
   retina.addEventListener('change', photos);
 
+  function initMobileMenu() {
+    const panel = document.getElementById('nav1078527061');
+    const bar = document.querySelector('#rec1078527061 .tmenu-mobile');
+    const toggle = bar?.querySelector('.t-menuburger');
+    if (!panel || !toggle) return;
+    toggle.setAttribute('aria-controls', panel.id);
+    panel.addEventListener('click', e => {
+      if (!e.target.closest('a[href]') || !bar.classList.contains('tmenu-mobile_opened')) return;
+      // Collapse before the browser calculates the anchor's scroll position.
+      // Keep the exported menu's toggle state in sync for the next opening.
+      panel.style.display = 'none';
+      bar.classList.remove('tmenu-mobile_opened');
+      toggle.classList.remove('t-menuburger-opened');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  }
+  document.addEventListener('DOMContentLoaded', initMobileMenu);
+
   function initHome() {
     const services = document.getElementById('rec1058944676');
     const works = document.getElementById('rec1058944826');
