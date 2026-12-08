@@ -6,9 +6,14 @@ from pathlib import Path
 root = Path(__file__).resolve().parent
 dist = root / "dist"
 pages = {}
-for page in ("index", "etap"):
-    source = (dist / (page + ".html")).read_text("utf8")
+for page, path in (("index", root.parent / "index.html"), ("etap", dist / "etap.html")):
+    source = path.read_text("utf8")
     source = source.split("<head>", 1)[1]
+    # Normalize the published paths before embedding the pages and resources.
+    if page == "index":
+        source = source.replace("andreev-copy/dist/", "")
+    else:
+        source = source.replace('href="../../index.html"', 'href="index.html"')
     source = source.replace("'self' file:", "blob:")
     for dest in ("index", "etap"):
         source = source.replace(dest + ".html", "?page=" + dest)
